@@ -1,0 +1,5 @@
+category,name,description,price_min,price_max,vegan,vegetarian
+Broodjes,Kaas,met microbieel stremsel,4.5,7.0,false,true
+Broodjes,Hesp,,4.5,7.0,false,false
+Broodjes,Kaas & hesp,,5.0,7.5,false,false
+Broodjes,Cannibal,,5.0,7.5,false,false

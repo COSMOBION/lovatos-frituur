@@ -1,0 +1,11 @@
+category,name,description,price_min,price_max,vegan,vegetarian
+Frietjes,Friet,,2.7,6.2,false,true
+Frietjes,Speciaal,,4.5,8.0,false,true
+Frietjes,Goulash,ook vegan; huisgemaakt,7.5,10.0,true,true
+Frietjes,Stoofvlees,ook vegan; huisgemaakt,7.5,10.0,true,true
+Frietjes,Videe,kip of vegan; huisgemaakt,7.5,10.0,true,true
+Frietjes,Bolognaise,,4.5,8.0,false,false
+Frietjes,Stoofvleessaus,vegan,4.5,8.0,true,true
+Frietjes,Goulashsaus,vegan,4.5,8.0,true,true
+Frietjes,Gyros,,8.5,9.0,false,false
+Frietjes,Pitavlees,,8.5,9.0,false,false

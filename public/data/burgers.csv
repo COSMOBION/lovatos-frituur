@@ -1,0 +1,40 @@
+category,name,description,price_min,price_max,vegan,vegetarian
+Burgers,Bockworstburger,,6.2,9.5,false,false
+Burgers,Bouletburger,,5.5,8.5,false,false
+Burgers,Braadworst saus ajuin,,6.0,9.0,false,false
+Burgers,Braadworst groenten,,6.0,9.0,false,false
+Burgers,Goulashkroketburger 2 stuks,,6.5,9.2,false,false
+Burgers,Stoofvleeskroketburger 2 stuks,,6.5,9.2,false,false
+Burgers,Kaaskroketburger 2 stuks,,6.0,9.0,false,true
+Burgers,Kipcornburger,,5.7,8.8,false,false
+Burgers,"Lange hamburger saus, ajuin",,5.0,8.0,false,false
+Burgers,Lange hamburger groenten,,5.5,8.5,false,false
+Burgers,Mexicaan extreemburger,,6.0,9.0,false,false
+Burgers,Mexicaan,burger,5.6,8.5,false,false
+Burgers,Picknickburger visstick,,6.5,9.5,false,false
+Burgers,kipkrokantburger,,7.0,10.0,false,false
+Burgers,Pitavlees broodje,,7.5,7.5,false,false
+Burgers,Playboyburger,,6.5,9.5,false,false
+Burgers,Satéburger,,7.0,10.0,false,false
+Burgers,Servelaburger,,6.0,9.0,false,false
+Burgers,Viandelburger,,5.5,8.5,false,false
+Burgers,Vleeskroketburger 2 stuks,,6.5,9.2,false,false
+Burgers,Amerikaan pikant,,5.5,8.5,false,false
+Burgers,Bamiburger,,5.5,8.5,true,true
+Burgers,Bicky met groentjes,,4.2,4.2,false,false
+Burgers,Bicky Royal met groentjes,,5.8,5.8,false,false
+Burgers,Cheeseburger,,5.8,8.8,false,false
+Burgers,Croqueburger kaas & hesp,,6.1,9.1,false,false
+Burgers,Fishburger,,5.5,8.5,false,false
+Burgers,Fishcornburger,,7.0,10.0,false,false
+Burgers,"Hamburger saus, ajuin",,5.0,8.0,false,false
+Burgers,Hawaiaan ananas,,5.8,8.8,false,false
+Burgers,Kipburger,,6.5,9.5,false,false
+Burgers,Kipburger hawai,,6.8,10.0,false,false
+Burgers,Limburger hesp,,5.8,8.8,false,false
+Burgers,Grumpy jalapeñoburger,,6.0,9.0,false,false
+Burgers,Ribsterburger,,6.0,9.0,false,false
+Burgers,Baconburger,,5.8,8.8,false,false
+Burgers,Baconcheeseburger,,6.1,9.1,false,false
+Burgers,Bickybacon,,4.7,4.7,false,false
+Burgers,Bickybaconcheese,,5.0,5.0,false,false

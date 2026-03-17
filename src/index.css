@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary Background (Main Color) - Light Theme */
+  --color-brand-bg: #FFFFFF;
+  --color-brand-bg-sec: #FFF9F9;
+  --color-brand-bg-cont: #F6F1F1;
+  
+  /* Dark theme sections (Header, Footer, Hero) - Red */
+  --color-brand-dark: #7A0C0C;
+  --color-brand-dark-sec: #A31212;
+  --color-brand-dark-border: rgba(255, 255, 255, 0.1);
+
+  /* Accents */
+  --color-brand-accent: #F5B942;
+  --color-brand-accent-hover: #FFD166;
+  --color-brand-accent-deep: #D99A2B;
+  --color-brand-vegan: #3FA34D;
+  --color-brand-vegan-light: #3FA34D;
+  --color-brand-vegan-dark: #3FA34D;
+
+  /* Text colors - Dark for light backgrounds */
+  --color-brand-text: #111827;
+  --color-brand-text-sec: #6B5252;
+  --color-brand-text-muted: #A38B8B;
+  
+  /* Text colors for dark sections (Red backgrounds) */
+  --color-brand-text-inverse: #FFFFFF;
+  --color-brand-text-inverse-sec: #F3D6C6;
+  --color-brand-text-inverse-muted: #D1A5A5;
+
+  /* Cards and Borders - Light Theme */
+  --color-brand-card: #FFFFFF;
+  --color-brand-card-hover: #F9FAFB;
+  --color-brand-border: #FADCDC;
+  --color-brand-border-accent: rgba(122, 12, 12, 0.4);
+
+  --animate-marquee: marquee 30s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for horizontal lists */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,50 @@
+category,name,description,price_min,price_max,vegan,vegetarian
+Snacks,Bami,,2.7,2.7,true,true
+Snacks,Berehap,,4.7,4.7,false,false
+Snacks,Bicky wrap,,4.3,4.3,false,false
+Snacks,Bitterballen,,2.5,2.5,false,false
+Snacks,Bockworst,,3.8,3.8,false,false
+Snacks,Loempidel,,3.0,3.0,false,false
+Snacks,Boulet,,2.7,2.7,false,false
+Snacks,Boulet speciaal,,3.8,3.8,false,false
+Snacks,Braadworst,,3.7,3.7,false,false
+Snacks,Broccoli Nuggets,,3.5,3.5,true,true
+Snacks,Cheesycrack,,3.4,3.4,false,false
+Snacks,Kipkrokant,,5.0,5.0,false,false
+Snacks,Chili-cheese nuggets,,4.5,4.5,true,true
+Snacks,Chix,,4.0,4.0,false,false
+Snacks,Fishcorn,,5.0,5.0,false,false
+Snacks,Fricandel,,2.3,2.3,false,false
+Snacks,Fricandel speciaal,,3.4,3.4,false,false
+Snacks,Fricandel XXL,,4.0,4.0,false,false
+Snacks,Fricandel XXL speciaal,,5.3,5.3,false,false
+Snacks,G'hacky,,3.0,3.0,false,false
+Snacks,Goulashkroket,,2.8,2.8,false,false
+Snacks,Stoofvleeskroket,,2.5,2.5,false,false
+Snacks,Kaaskroket,,2.5,2.5,false,true
+Snacks,Kaassouflé,,2.9,2.9,true,true
+Snacks,Kipcorn,,3.0,3.0,false,false
+Snacks,Kippets,,4.0,4.0,false,false
+Snacks,Loempia,,4.5,4.5,false,false
+Snacks,Lucifer,,3.7,3.7,false,false
+Snacks,Mega Mix,,4.5,4.5,false,false
+Snacks,Mexicaan Extreem,,3.4,3.4,false,false
+Snacks,Mexicaan,,3.0,3.0,false,false
+Snacks,Mini loempia's,,3.4,3.4,true,true
+Snacks,Mosselen potje,,5.0,5.0,false,false
+Snacks,Picknicker,,4.1,4.1,false,false
+Snacks,Playboy,,3.9,3.9,false,false
+Snacks,Playboy speciaal,,4.9,4.9,false,false
+Snacks,Propellor,,5.8,5.8,false,false
+Snacks,Ribster,,3.3,3.3,false,false
+Snacks,Saté,,4.8,4.8,false,false
+Snacks,Servela,,3.4,3.4,false,false
+Snacks,Servela speciaal,,4.4,4.4,false,false
+Snacks,Sitostick,,4.0,4.0,false,false
+Snacks,Spoetnick,,3.9,3.9,false,false
+Snacks,Taco,,3.9,3.9,false,false
+Snacks,Viandelle,,2.9,2.9,false,false
+Snacks,Viandelle speciaal,,3.9,3.9,false,false
+Snacks,Vlampijp,,3.6,3.6,false,false
+Snacks,Vleeskroket,,2.5,2.5,false,false
+Snacks,Zigeunerstick,,3.5,3.5,false,false
